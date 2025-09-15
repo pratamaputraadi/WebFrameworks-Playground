@@ -1,0 +1,201 @@
+/* Reset Universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body & Tipografi Dasar */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa; /* Latar yang lebih cerah dan bersih */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigasi Utama */
+.navigasi-utama {
+    background-color: #2E7D32; /* Warna hijau alam */
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.merek {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.daftar-tautan a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.daftar-tautan a:hover {
+    color: #a5d6a7; /* Hijau muda untuk hover */
+}
+
+/* Wadah Konten */
+.wadah-sorotan,
+.wadah {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px; /* Sudut lebih lembut */
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Judul */
+h1 {
+    color: #2E7D32;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+p.lead {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Kaki Halaman */
+.kaki-halaman {
+    text-align: center;
+    padding: 20px;
+    background-color: #343a40; /* Warna gelap modern */
+    color: white;
+    margin-top: 40px;
+}
+
+/* Formulir Temuan */
+.formulir-temuan {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.grup-input {
+    margin-bottom: 20px;
+}
+
+.grup-input label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.grup-input input[type="text"],
+.grup-input select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+/* Tombol Aksi */
+.tombol-aksi {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Diterapkan pada form */
+    font-size: 1.1rem; /* Diterapkan pada form */
+}
+
+/* Tombol Utama (di luar form) */
+.tombol-utama {
+    background-color: #2E7D32;
+    padding: 10px 20px;
+}
+.tombol-utama:hover,
+.formulir-temuan .tombol-aksi:hover {
+    background-color: #1B5E20; /* Hijau lebih gelap untuk hover */
+}
+.formulir-temuan .tombol-aksi{
+    background-color: #2E7D32;
+}
+
+/* Tabel Data */
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabel-data th, .tabel-data td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabel-data th {
+    background-color: #2E7D32;
+    color: white;
+}
+
+.tabel-data tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.tabel-data tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+/* Kepala Halaman & Sorotan */
+.bagian-sorotan,
+.kepala-halaman {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+}
+
+.bagian-sorotan h1, .bagian-sorotan p,
+.kepala-halaman h1, .kepala-halaman p {
+    text-align: left;
+    margin: 0;
+}
+
+/* Galeri */
+.galeri {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.bingkai-pemandangan {
+    width: 50%;
+    border: 1px solid #2E7D32; /* Border hijau */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.bingkai-pemandangan img {
+    max-width: 100%;
+    height: auto;
+}
+
+.bingkai-pemandangan h5 {
+    margin: 10px 0;
+    color: #333;
+}
